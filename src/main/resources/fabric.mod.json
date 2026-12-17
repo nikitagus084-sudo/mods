@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmare",
+  "version": "${version}",
+  "name": "Nightmare: Наблюдатель",
+  "description": "Кооперативный хоррор с сюжетом.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nightmare.NightmareMod"],
+    "client": ["com.nightmare.client.NightmareClient"]
+  },
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "fabric-api": "*" }
+}

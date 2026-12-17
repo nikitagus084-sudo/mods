@@ -1,0 +1,9 @@
+{
+  "item.nightmare.cursed_doll": "Проклятая кукла",
+  "item.nightmare.cursed_mirror": "Проклятое зеркало",
+  "item.nightmare.cursed_mask": "Маска Наблюдателя",
+  "item.nightmare.watcher_spawn_egg": "Яйцо призыва: Наблюдатель",
+  "entity.nightmare.watcher": "Наблюдатель",
+  "itemGroup.nightmare.main": "Nightmare",
+  "block.nightmare.upgrader": "Алтарь апгрейда"
+}
